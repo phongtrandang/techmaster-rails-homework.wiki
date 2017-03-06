@@ -1,5 +1,3 @@
-Bài 1: Ruby excercises
-
 class NumberOperation
   # count digit of number N
   def count_digit(number)
